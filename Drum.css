@@ -1,0 +1,67 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background-color: #14171f;
+  color: #f4f6fb;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+#drum-machine {
+  width: 100%;
+  max-width: 420px;
+  padding: 1.5rem;
+  border-radius: 14px;
+  background-color: #1e2330;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+  display: grid;
+  gap: 1.25rem;
+}
+
+#display {
+  margin: 0;
+  padding: 0.9rem 1rem;
+  text-align: center;
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  background-color: #11151f;
+  color: #5eead4;
+  border: 1px solid #2e364a;
+  border-radius: 8px;
+}
+
+#pad-bank {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+}
+
+.drum-pad {
+  aspect-ratio: 1 / 1;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #f8fafc;
+  background-color: #2b3347;
+  border: 2px solid #3c4763;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.08s ease, background-color 0.12s ease, border-color 0.12s ease;
+}
+
+.drum-pad:hover {
+  background-color: #36415a;
+  border-color: #5eead4;
+}
+
+.drum-pad.active,
+.drum-pad:active {
+  transform: scale(0.96);
+  background-color: #0f766e;
+  border-color: #5eead4;
+}
